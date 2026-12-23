@@ -1,8 +1,8 @@
 {
   "name": "@kornejew/consoleprint",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "A package providing different methods and utilitys for pritty console output and logging.",
-  "main": "index.js",
+  "main": "dist/console-print.js",
   "publishConfig": {
     "access": "public"
   },
@@ -16,7 +16,7 @@
     "start:dev": "npx nodemon",
     "start": "npm run build && node build/index.js",
     "build": "rimraf ./build && tsc",
-    "publish": "npm run lint && npm run build && tsc && npm publish"
+    "publish": "npm run lint && npm run build && npm publish"
   },
   "repository": {
     "type": "git",

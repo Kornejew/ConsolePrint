@@ -1,3 +1,5 @@
+import { Color } from "./model/color";
+import { Icon } from "./model/icon";
 import { ConsolePrint } from "./console-print";
 
 function main() {
@@ -19,6 +21,7 @@ function main() {
     cp.debug('this the 1st debug of a group', 'this is the 2nd debug of a group')
     cp.assert('this is an assert message')
     cp.assert('this the 1st assert of a group', 'this is the 2nd assert of a group')
-}
+    cp.message('atest', Color.MAGENTA, Color.BLACK, Icon.ERROR);
+}   
 
 main();
